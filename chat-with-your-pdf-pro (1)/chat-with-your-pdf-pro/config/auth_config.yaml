@@ -1,0 +1,19 @@
+# Default login for local/demo use.
+# Username: admin   |   Password: ChangeMe123!
+# IMPORTANT: change this password (or add your own users) before deploying publicly.
+# Generate a new hash with: python scripts/generate_password.py
+
+credentials:
+  usernames:
+    admin:
+      name: Bhanu Jai Chandu
+      email: palanilathajaichandu@gmail.com
+      password: $2b$12$7A4bw8aa1DXbuKOKxTa/5Ob0L78aDzVv.xN5GiOkgCLeVc8TVD79O
+
+cookie:
+  name: chat_with_pdf_pro_cookie
+  key: change_this_signing_key_before_deploying
+  expiry_days: 7
+
+preauthorized:
+  emails: []
